@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Dashboard</h2>
+
+        <button id="logoutBtn">
+            Đăng xuất
+        </button>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="user-info">
+            <h3>Thông tin đăng nhập</h3>
+
+            <p>
+                Username:
+                <span id="currentUsername"></span>
+            </p>
+
+            <p>
+                Role:
+                <span id="currentRole"></span>
+            </p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Hồ sơ cá nhân</h3>
+
+                <p>
+                    Xem thông tin profile
+                </p>
+
+                <button id="btnProfile">
+                    Xem hồ sơ
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Đơn hàng</h3>
+
+                <p>
+                    Xem đơn hàng của bạn
+                </p>
+
+                <button id="btnOrders">
+                    Xem đơn hàng
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Tệp tin</h3>
+
+                <p>
+                    Xem các tệp cá nhân
+                </p>
+
+                <button id="btnFiles">
+                    Xem tệp tin
+                </button>
+            </div>
+
+        </section>
+
+        <section class="result">
+
+            <h3>Kết quả API</h3>
+
+            <pre id="output"></pre>
+
+        </section>
+
+    </main>
+
+    <script src="./js/dashboard.js"></script>
+
+</body>
+</html>

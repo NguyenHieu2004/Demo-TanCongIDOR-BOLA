@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "username": "user2",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+
+  "profiles": [
+    {
+      "userId": 2,
+      "fullName": "Nguyen Van A",
+      "cccd": "079123456789",
+      "phone": "0901111111",
+      "address": "Ho Chi Minh"
+    },
+    {
+      "userId": 3,
+      "fullName": "Tran Thi B",
+      "cccd": "079987654321",
+      "phone": "0902222222",
+      "address": "Da Nang"
+    }
+  ],
+
+  "orders": [
+    {
+      "orderId": 101,
+      "ownerId": 2,
+      "product": "iPhone 16"
+    },
+    {
+      "orderId": 102,
+      "ownerId": 3,
+      "product": "MacBook Air"
+    }
+  ],
+
+  "files": [
+    {
+      "fileId": 201,
+      "ownerId": 2,
+      "fileName": "hopdong_user1.pdf"
+    },
+    {
+      "fileId": 202,
+      "ownerId": 3,
+      "fileName": "hopdong_user2.pdf"
+    }
+  ]
+}
