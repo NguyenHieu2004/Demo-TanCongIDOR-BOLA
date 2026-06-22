@@ -32,10 +32,10 @@ app.use("/api",
     fileRoutes);
 
 app.listen(
-    5500,
+    3000,
     () => {
         console.log(
-            "Server running on port 5500"
+            "Server running on port 3000"
         );
     }
 );
